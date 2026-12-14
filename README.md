@@ -2,6 +2,7 @@
   <img src="./assets/banner.svg" alt="K — AI Integration &amp; Systems Architect" width="100%">
 </p>
 
+
 <br>
 
 <p align="center">
